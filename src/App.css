@@ -1,0 +1,16 @@
+:root {
+  --color-accent: #153894;
+  --color-surface: #edf2f9;
+  --color-text: #17263d;
+  --font-family: system-ui, sans-serif;
+  --radius: 0.375rem;
+}
+
+body {
+  color: var(--color-text);
+  font-family: var(--font-family);
+}
+
+button {
+  font: inherit;
+}
