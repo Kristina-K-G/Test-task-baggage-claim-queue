@@ -1,0 +1,141 @@
+.page {
+  max-width: 64rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.page h1 {
+  margin: 0 0 1.25rem;
+  color: var(--color-accent);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.button {
+  padding: 0.5rem 0.875rem;
+  border: 1px solid #d5deec;
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #e0e9f7;
+}
+
+.button[aria-pressed='true'],
+.button.primaryButton {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.layout {
+  display: flex;
+  gap: 1.5rem;
+  margin-block-start: 1rem;
+}
+
+.results {
+  flex: 1;
+  min-width: 0;
+}
+
+.error p {
+  margin: 0 0 0.75rem;
+}
+
+.details {
+  flex: 0 0 16rem;
+  box-sizing: border-box;
+  align-self: flex-start;
+  position: sticky;
+  top: 1rem;
+}
+
+.details:not(:empty),
+.error {
+  padding: 1rem;
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+}
+
+.details h2 {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 1.125rem;
+}
+
+.details dl {
+  margin: 0.75rem 0 0;
+}
+
+.details dt {
+  font-weight: 600;
+}
+
+.details dd {
+  margin: 0;
+}
+
+.details dd + dt {
+  margin-block-start: 0.5rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #dfe5ec;
+}
+
+.table th {
+  background-color: var(--color-surface);
+}
+
+.request {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-accent);
+  text-decoration: underline;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.request[aria-expanded='true'] {
+  font-weight: bold;
+}
+
+.page button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 48rem) {
+  .layout {
+    flex-direction: column-reverse;
+    gap: 1rem;
+  }
+
+  .details {
+    flex-basis: auto;
+    position: static;
+  }
+
+  .details:empty {
+    display: none;
+  }
+}
